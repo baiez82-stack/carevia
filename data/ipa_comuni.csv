@@ -535,7 +535,7 @@ Pietrafitta,CS,Calabria,Comune di Pietrafitta,https://www.comune.pietrafitta.cs.
 Pietrapaola,CS,Calabria,Comune di Pietrapaola,https://www.comune.pietrapaola.cs.it,protocollo.pietrapaola@virgilio.it,protocollogenerale.pietrapaola@asmepec.it,c_g622
 Plataci,CS,Calabria,Comune di Plataci,https://www.comune.plataci.cs.it,,anagrafe.plataci.cs@legalmail.it,c_g733
 Praia a Mare,CS,Calabria,Comune di Praia a Mare,https://www.comune.praiaamare.cs.it,,protocollo.praia@asmepec.it,c_g975
-Rende,CS,Calabria,Comune di Rende,https://www.comune.rende.cs.it,,protocollo.rende@pec.it,c_h235
+Rende,CS,Calabria,Comune di Rende,https://www.comune.rende.cs.it,,protocollo@pec.comune.rende.cs.it,c_h235
 Rocca Imperiale,CS,Calabria,Comune di Rocca Imperiale,https://www.comune.roccaimperiale.cs.it,protocollo@comune.roccaimperiale.cs.it,comuneroccaimperiale.segreteria@postecert.it,c_h416
 Roggiano Gravina,CS,Calabria,Comune di Roggiano Gravina,https://www.comune.roggianogravina.cs.it,ragioneria@comune.roggianogravina.cs.it,sindaco@pec.comune.roggianogravina.cs.it,c_h488
 Rogliano,CS,Calabria,Comune di Rogliano,https://www.comune.rogliano.cs.it,amministrativo@comune.rogliano.cs.it,protocollo.rogliano@asmepec.it,c_h490
@@ -1822,7 +1822,7 @@ Cassacco,UD,Friuli-Venezia Giulia,Comune di Cassacco,https://www.comune.cassacco
 Castions di Strada,UD,Friuli-Venezia Giulia,Comune di Castions di Strada,https://www.comune.castionsdistrada.ud.it,protocollo@comune.castionsdistrada.ud.it,comune.castionsdistrada@certgov.fvg.it,c_c327
 Cavazzo Carnico,UD,Friuli-Venezia Giulia,Comune di Cavazzo Carnico,https://www.comune.cavazzocarnico.ud.it,affari.generali@comune.cavazzocarnico.ud.it,comune.cavazzocarnico@certgov.fvg.it,c_c389
 Cercivento,UD,Friuli-Venezia Giulia,Comune di Cercivento,https://www.comune.cercivento.ud.it,comune@comune.cercivento.ud.it,comune.cercivento@certgov.fvg.it,c_c494
-Cervignano del Friuli,UD,Friuli-Venezia Giulia,Comune di Cervignano del Friuli,https://www.cervignanodelfriuli.net,informatica-impianti@comune.cervignanodelfriuli.ud.it,comune.cervignanodelfriuli@certgov.fvg.it,c_c556
+Cervignano del Friuli,UD,Friuli-Venezia Giulia,Comune di Cervignano del Friuli,https://www.comune.cervignanodelfriuli.ud.it/,informatica-impianti@comune.cervignanodelfriuli.ud.it,comune.cervignanodelfriuli@certgov.fvg.it,c_c556
 Chiopris-Viscone,UD,Friuli-Venezia Giulia,Comune di Chiopris-viscone,https://www.comune.chiopris-viscone.ud.it,protocollo@com-chiopris-viscone.regione.fvg.it,comune.chioprisviscone@certgov.fvg.it,c_c641
 Chiusaforte,UD,Friuli-Venezia Giulia,Comune di Chiusaforte,https://www.comune.chiusaforte.ud.it,,comune.chiusaforte@certgov.fvg.it,c_c656
 Cividale del Friuli,UD,Friuli-Venezia Giulia,Comune di Cividale del Friuli,https://www.comune.cividale-del-friuli.ud.it,,comune.cividaledelfriuli@CERTgov.fvg.it,c_c758
@@ -4508,7 +4508,7 @@ Monleale,AL,Piemonte,Comune di Monleale,https://www.comune.monleale.al.it,monlea
 Montacuto,AL,Piemonte,Comune di Montacuto,https://www.comune.montacuto.al.it,info@comune.montacuto.al.it,protocollo@pec.comune.montacuto.al.it,c_f387
 Montaldeo,AL,Piemonte,Comune di Montaldeo,https://www.comune.montaldeo.al.it,comunemontaldeo@libero.it,montaldeo@cert.ruparpiemonte.it,c_f403
 Montaldo Bormida,AL,Piemonte,Comune di Montaldo Bormida,https://www.comune.montaldobormida.al.it/,info@comune.montaldobormida.al.it,montaldo.bormida@cert.ruparpiemonte.it,c_f404
-Montecastello,AL,Piemonte,Comune di Montecastello,https://www.comune.montecastello.al.it,segreteria@pec.comune.montecastello.al.it,,c_f455
+Montecastello,AL,Piemonte,Comune di Montecastello,https://www.comune.montecastello.al.it,segreteria@comune.montecastello.al.it,segreteria@pec.comune.montecastello.al.it,c_f455
 Montechiaro d'Acqui,AL,Piemonte,Comune di Montechiaro d'Acqui,https://www.comune.montechiarodacqui.al.it,montechiaro.acqui@ruparpiemonte.it,montechiaro.dacqui@cert.ruparpiemonte.it,c_f469
 Montegioco,AL,Piemonte,Comune di Montegioco,https://www.comune.montegioco.al.it,,protocollo@pec.comune.montegioco.al.it,c_f518
 Montemarzino,AL,Piemonte,Comune di Montemarzino,https://www.comune.montemarzino.al.it,info@comune.montemarzino.al.it,montemarzino@cert.ruparpiemonte.it,c_f562
@@ -5976,7 +5976,7 @@ Orotelli,NU,Sardegna,Comune di Orotelli,https://www.comune.orotelli.nu.it,protoc
 Ortueri,NU,Sardegna,Comune di Ortueri,https://www.comune.ortueri.nu.it,protocollo@comune.ortueri.nu.it,protocollo@pec.comune.ortueri.nu.it,c_g146
 Orune,NU,Sardegna,Comune di Orune,https://www.comune.orune.nu.it,,protocollo@pec.comune.orune.nu.it,c_g147
 Osidda,NU,Sardegna,Comune di Osidda,https://www.comune.osidda.nu.it,,protocollo@pec.comune.osidda.nu.it,c_g154
-Ottana,NU,Sardegna,Comune di Ottana,https://www.comune.ottana.nu.it,marilena.pirisi@comune.ottana.nu.it,protocollo@pec.comune.ottana.nu.it,c_g191
+Ottana,NU,Sardegna,Comune di Ottana,https://www.comune.ottana.nu.it,michela.piras@comune.ottana.nu.it,protocollo@pec.comune.ottana.nu.it,c_g191
 Ovodda,NU,Sardegna,Comune di Ovodda,https://www.comune.ovodda.nu.it,ragioneria@comune.ovodda.nu.it,protocollo.ovodda@pec.comunas.it,c_g201
 Posada,NU,Sardegna,Comune di Posada,https://www.comune.posada.nu.it,info@comune.posada.nu.it,protocollo@pec.comune.posada.nu.it,c_g929
 Sarule,NU,Sardegna,Comune di Sarule,https://www.comune.sarule.nu.it,ragioneria@comunesarule.nu.it,protocollo.sarule@pec.comunas.it,c_i448
@@ -7703,7 +7703,7 @@ Carrè,VI,Veneto,Comune di Carre',https://www.comune.carre.vi.it,,carre.vi@cert.
 Cartigliano,VI,Veneto,Comune di Cartigliano,https://www.comune.cartigliano.vi.it,ragioneria@comune.cartigliano.vi.it,cartigliano.vi@cert.ip-veneto.net,c_b844
 Cassola,VI,Veneto,Comune di Cassola,https://www.comune.cassola.vi.it,protocollo@comune.cassola.vi.it,protocollo@pec.comune.cassola.vi.it,c_c037
 Castegnero Nanto,VI,Veneto,Comune di Castegnero Nanto,https://www.comune.castegneronanto.vi.it,,comune.castegneronanto.vi@pecveneto.it,17UW94ZL
-Castelgomberto,VI,Veneto,Comune di Castelgomberto,https://www.comune.castelgomberto.vi.it,,castelgomberto.vi@cert.ip-veneto.net,c_c119
+Castelgomberto,VI,Veneto,Comune di Castelgomberto,https://www.comune.castelgomberto.vi.it,demografia@comune.castelgomberto.vi.it,castelgomberto.vi@cert.ip-veneto.net,c_c119
 Chiampo,VI,Veneto,Comune di Chiampo,https://www.comune.chiampo.vi.it,,protocollo.comune.chiampo.vi@pecveneto.it,c_c605
 Chiuppano,VI,Veneto,Comune di Chiuppano,https://www.comune.chiuppano.vi.it,,chiuppano.vi@cert.ip-veneto.net,c_c650
 Cogollo del Cengio,VI,Veneto,Comune di Cogollo del Cengio,https://www.comune.cogollodelcengio.vi.it,protocollo@comune.cogollodelcengio.vi.it,protocollo.comune.cogollodelcengio.vi@pecveneto.it,c_c824
